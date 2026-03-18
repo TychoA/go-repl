@@ -1,4 +1,4 @@
-module github.com/tatsma/go-repl
+module github.com/TychoA/go-repl
 
 go 1.25.3
 
