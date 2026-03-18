@@ -4,6 +4,8 @@
 
 An interactive Go REPL for the terminal. Run Go code line by line without setting up a file or opening a browser — like Python's REPL, but for Go.
 
+Powered by Copilot CLI.
+
 ## Install
 
 **From source** (requires Go 1.21+):
