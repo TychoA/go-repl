@@ -11,13 +11,13 @@ Powered by Copilot CLI.
 **From source** (requires Go 1.21+):
 
 ```bash
-go install github.com/tatsma/go-repl@latest
+go install github.com/TychoA/go-repl@latest
 ```
 
 Or clone and build locally:
 
 ```bash
-git clone https://github.com/tatsma/go-repl
+git clone https://github.com/TychoA/go-repl
 cd go-repl
 go build -o go-repl .
 ```
