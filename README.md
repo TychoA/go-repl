@@ -11,7 +11,7 @@ Powered by Copilot CLI.
 **From source** (requires Go 1.21+):
 
 ```bash
-go install github.com/TychoA/go-repl@latest
+go install github.com/TychoA/go-repl
 ```
 
 Or clone and build locally:
