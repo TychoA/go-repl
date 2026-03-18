@@ -1,5 +1,7 @@
 # go-repl
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 An interactive Go REPL for the terminal. Run Go code line by line without setting up a file or opening a browser — like Python's REPL, but for Go.
 
 ## Install
