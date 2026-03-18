@@ -8,8 +8,8 @@ import (
 "github.com/charmbracelet/bubbles/textinput"
 tea "github.com/charmbracelet/bubbletea"
 "github.com/charmbracelet/lipgloss"
-"github.com/tatsma/go-repl/internal/executor"
-"github.com/tatsma/go-repl/internal/history"
+"github.com/TychoA/go-repl/internal/executor"
+"github.com/TychoA/go-repl/internal/history"
 )
 
 // Styles

@@ -6,7 +6,7 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/spf13/cobra"
-	"github.com/tatsma/go-repl/internal/repl"
+	"github.com/TychoA/go-repl/internal/repl"
 )
 
 var rootCmd = &cobra.Command{

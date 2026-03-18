@@ -1,6 +1,6 @@
 package main
 
-import "github.com/tatsma/go-repl/cmd"
+import "github.com/TychoA/go-repl/cmd"
 
 func main() {
 	cmd.Execute()

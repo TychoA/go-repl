@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tatsma/go-repl/internal/history"
+	"github.com/TychoA/go-repl/internal/history"
 )
 
 func TestRunPrintln(t *testing.T) {

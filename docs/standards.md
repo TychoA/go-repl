@@ -51,7 +51,7 @@ go get github.com/spf13/cobra
 // main.go
 package main
 
-import "github.com/tatsma/go-repl/cmd"
+import "github.com/TychoA/go-repl/cmd"
 
 func main() {
     cmd.Execute()
@@ -115,7 +115,7 @@ The executor wraps user input into a complete Go program, writes it to a temp fi
 ## Module & Package Naming
 
 ```
-module github.com/tatsma/go-repl
+module github.com/TychoA/go-repl
 ```
 
 **Rules (from [Effective Go](https://go.dev/doc/effective_go#package-names)):**

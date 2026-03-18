@@ -54,7 +54,7 @@ Use `go/parser` + `go/ast` to classify each input line:
 ## Module
 
 ```
-module github.com/tatsma/go-repl
+module github.com/TychoA/go-repl
 ```
 
 ## Dependencies
